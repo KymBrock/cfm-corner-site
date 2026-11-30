@@ -544,7 +544,7 @@ Verses 1-7: The Voice of Christ and the Invitation to Be Gathered
 
 - Verse 5-7: Christ continues lamenting, explaining that those who were not gathered have suffered destruction because they refused to repent, but if they would return with a full purpose of heart, he wants to spare them. He extends His arms of mercy again, promising that if the people will now repent and come unto Him, He will gather them and protect them.
 
-- Verse 7: Christ warns that those who continue to reject Him will suffer further destruction, following the terms and conditions of the covenant that was issued to the fathers of the House of Israel, but those who repent will be saved and gathered into His fold. ([Deuteronomy 28](https://www.churchofjesuschrist.org/study/scriptures/ot/deut/28?lang=eng)-32, [2 Nephi 1:20](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/1?lang=eng#p20))
+- Verse 7: Christ warns that those who continue to reject Him will suffer further destruction, following the terms and conditions of the covenant that was issued to the fathers of the House of Israel, but those who repent will be saved and gathered into His fold. (<a href="https://www.blueletterbible.org/kjv/deu/28/1/" data-ref="Deuteronomy 28">Deuteronomy 28</a>-32, [2 Nephi 1:20](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/1?lang=eng#p20))
 
 - [Why Did Jesus Christ Compare Himself to a Hen?](https://knowhy.bookofmormoncentral.org/knowhy/why-did-jesus-christ-compare-himself-to-a-hen)
 

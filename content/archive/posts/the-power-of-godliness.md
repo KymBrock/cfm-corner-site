@@ -432,7 +432,7 @@ The new song echoes what God has declared from the beginning. His covenant, His 
 
 In ancient Israel, Moses taught the people that obedience to the law was their covenantal echo—their way of singing back to God. “The song of the heart is a prayer unto me.” In the Old Testament, the Song of Moses (Deuteronomy 32) was composed as a witness to this covenant:
 
-“This song shall testify against them…” (See[ ](https://www.churchofjesuschrist.org/study/scriptures/ot/deut/31?lang=eng)[Deuteronomy 31:19–21](https://www.churchofjesuschrist.org/study/scriptures/ot/deut/31?lang=eng))
+“This song shall testify against them…” (See<a href="https://www.blueletterbible.org/kjv/deu/31/1/" data-ref="Deuteronomy 31"> </a>[Deuteronomy 31:19–21](https://www.blueletterbible.org/kjv/deu/31/19-21/))
 
 In like manner, the “new song” becomes Zion’s testimony and witness. It fulfills the Torah’s purpose: to create and unite a holy people who reflect God’s nature and countenance.
 

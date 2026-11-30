@@ -320,7 +320,7 @@ Questions for Contemplation: 
 
 - [D&C 3:7–10 (Related chastening for losing 116 pages)](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/3)
 
-- -[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/18.1)[Luke 18:1 (Men ought always to pray)](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/18.1)
+- -[ ](https://www.blueletterbible.org/kjv/luk/18/1/)[Luke 18:1 (Men ought always to pray)](https://www.blueletterbible.org/kjv/luk/18/1/)
 
 Verses 6–10 – Mercy and Conditional Blessings
 
@@ -368,7 +368,7 @@ Reflection Questions:
 
 3. Why might God allow challenges or adversarial plots to unfold, and how could such experiences actually strengthen faith or clarify truth?
 
-- [Isaiah 55:8–9 (God’s thoughts higher than ours)](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/55.8-9)
+- [Isaiah 55:8–9 (God’s thoughts higher than ours)](https://www.blueletterbible.org/kjv/isa/55/8-9/)
 
 - [“The Great Imitator”](https://www.churchofjesuschrist.org/study/general-conference/1987/10/the-great-imitator?lang=eng#title1) - Pres. Faust (excellent!)
 
@@ -406,7 +406,7 @@ Reflective Questions:
 
 4. How does understanding the adversary’s methods empower us to stand firm in moments of uncertainty or trial—both spiritually and in our day-to-day decisions?
 
-- [2 Timothy 1:7 (God has not given us a spirit of fear)](https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/1.7)
+- [2 Timothy 1:7 (God has not given us a spirit of fear)](https://www.blueletterbible.org/kjv/2ti/1/7/)
 
 - [2 Corinthians 11:14](https://www.blueletterbible.org/kjv/2co/11/14/s_1089014) (Satan transforms himself into an angel of light)
 
@@ -434,7 +434,7 @@ Reflective Questions:n
 
 3. In your own life, how have you seen the Lord protect or preserve His work against human schemes? In what ways has this reinforced your faith in God’s foreknowledge?
 
-- [Moses 4:4–6 (Satan’s cunning deception)](https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4.4-6)-[ ](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/29.20-21)[Isaiah 29:20–21 (Plots to make a man an offender)](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/29.20-21)
+- [Moses 4:4–6 (Satan’s cunning deception)](https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4.4-6)-[ ](https://www.blueletterbible.org/kjv/isa/29/20-21/)[Isaiah 29:20–21 (Plots to make a man an offender)](https://www.blueletterbible.org/kjv/isa/29/20-21/)
 
 - [Isaiah 5:20](https://www.blueletterbible.org/kjv/isa/5/20/s_684020) (Woe unto them that call evil good, and good evil)
 
@@ -464,7 +464,7 @@ Reflection Questions:
 
 4. Reflect on a time when trusting in God’s wisdom (rather than human schemes) protected you or others from unintended consequences. What did you learn about His justice or foresight?
 
-- [D&C 5:30 (Joseph’s instructions on translation)](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/5.30)-[ ](https://www.churchofjesuschrist.org/study/scriptures/ot/prov/3.5-6)[Proverbs 3:5–6 (Trust in the Lord)](https://www.churchofjesuschrist.org/study/scriptures/ot/prov/3.5-6)
+- [D&C 5:30 (Joseph’s instructions on translation)](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/5.30)-[ ](https://www.blueletterbible.org/kjv/pro/3/5-6/)[Proverbs 3:5–6 (Trust in the Lord)](https://www.blueletterbible.org/kjv/pro/3/5-6/)
 
 - [Proverbs 29:5](https://www.blueletterbible.org/kjv/pro/29/5/s_657005) (Warning about flattery)
 
@@ -648,7 +648,7 @@ Reflection Questions:
 
 4. What cautions do these verses offer about misusing the Lord’s name or persecuting His Church? How do they invite us to protect and uphold each other in faith?
 
-- [Acts 4:20 (We cannot but speak what we have seen and heard)](https://www.churchofjesuschrist.org/study/scriptures/nt/acts/4.20)
+- [Acts 4:20 (We cannot but speak what we have seen and heard)](https://www.blueletterbible.org/kjv/act/4/20/)
 
 - [Matthew 16:18](https://www.blueletterbible.org/kjv/mat/16/18/s_945018) (Christ will build His Church, and the gates of hell shall not prevail)
 
@@ -708,7 +708,7 @@ Reflection Questions:
 
 4. What practical steps can we take as modern disciples (“didaskō”) to systematically and accurately teach true doctrine, ensuring clarity rather than confusion?
 
-- [Matthew 28:19–20 (Teach all nations)](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/28.19-20)
+- [Matthew 28:19–20 (Teach all nations)](https://www.blueletterbible.org/kjv/mat/28/19-20/)
 
 - [Matthew 23:37](https://www.blueletterbible.org/kjv/mat/23/37/s_952037) (Gathering as a hen gathers her chickens)
 
@@ -744,11 +744,11 @@ Reflection Questions:
 
 4. How might a clearer grasp of “sōtēria” (salvation) inspire greater diligence in repenting and coming unto Christ personally?
 
-- [Revelation 21:6 (God is Alpha and Omega)](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/21.6)
+- [Revelation 21:6 (God is Alpha and Omega)](https://www.blueletterbible.org/kjv/rev/21/6/)
 
 - D&C 10:67–68 (Christ’s doctrine: “whoso repenteth… the same is my church”)
 
-- [Ephesians 1:22–23 (The Church is Christ’s body, filled by Him)](https://www.churchofjesuschrist.org/study/scriptures/nt/eph/1.22-23)
+- [Ephesians 1:22–23 (The Church is Christ’s body, filled by Him)](https://www.blueletterbible.org/kjv/eph/1/22-23/)
 
 - [2 Nephi 26:33](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/26.33) (All are alike unto God; none are denied who come unto Him)
 

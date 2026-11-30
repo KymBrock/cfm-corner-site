@@ -36,7 +36,7 @@ John W. Welch and Lynne Hilton Wilson
 
 Follow Him
 
-[E](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/14?lang=eng)aster 
+<a href="https://www.blueletterbible.org/kjv/mat/14/1/" data-ref="Matthew 14">E</a>aster 
 
 - Last Year: [Part 1](https://www.youtube.com/watch?v=NqH8LXLUTXk&list=PLmwhKQDUQ16iJiEpj1RAO6qqMFgoavJdu&index=30), [Part 2](https://www.youtube.com/watch?v=CPwp8BJScdc&list=PLmwhKQDUQ16iJiEpj1RAO6qqMFgoavJdu&index=29) 
 
@@ -128,7 +128,7 @@ Central to the argument is the misunderstanding of the term “Sabbath” which 
 
 The confusion arose because all the gospels say that there was a rush to get his (Christ&#x27;s) body off the cross and buried before sundown because the “Sabbath” was near. Everyone assumed the reference to “the Sabbath” had to be Saturday, so the crucifixion must have been on a Friday. However, as Jews know, the day of Passover itself is also a “Sabbath” or rest day, no matter what weekday it falls on. In the year 30 AD Friday, the 15th of the Jewish month Nisan was also a Sabbath, so two Sabbaths occurred back to back, Friday and Saturday. Matthew seems to know this as he says that the women who visited Jesus’ tomb came early Sunday morning “after the Sabbaths” (Matthew 28:1 uses the plural form [σαββάτων](https://www.blueletterbible.org/tools/interlinear/tr/mat/28/1/) "of the Sabbaths," indicating two Sabbaths).
 
-As is often the case, the gospel of John preserves a more accurate chronology of what went on. John specifies that the Wednesday night “last supper” was “before the festival of Passover” ([John 13:1](https://www.churchofjesuschrist.org/study/scriptures/nt/john/13?lang=eng&id=1-2#p0)).  He also notes that when Jesus’ accusers delivered him to be crucified on Thursday morning they would not enter Pilate’s courtyard because they would be defiled and would not be able to eat the Passover that evening (John 18:28). John knows that the Jews would be eating their traditional Seder meal Thursday evening. (John 19:31 ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/19/31/)) also refers to the day of Preparation and the next day being a special Sabbath. The word preparation, [Paraskevi](https://www.blueletterbible.org/lexicon/g3904/kjv/tr/0-1/), is the Greek name for [Friday](https://glosbe.com/el/en/%CF%80%CE%B1%CF%81%CE%B1%CF%83%CE%BA%CE%B5%CF%85%CE%AE)) 
+As is often the case, the gospel of John preserves a more accurate chronology of what went on. John specifies that the Wednesday night “last supper” was “before the festival of Passover” ([John 13:1](https://www.blueletterbible.org/kjv/jhn/13/1-2/)).  He also notes that when Jesus’ accusers delivered him to be crucified on Thursday morning they would not enter Pilate’s courtyard because they would be defiled and would not be able to eat the Passover that evening (John 18:28). John knows that the Jews would be eating their traditional Seder meal Thursday evening. (John 19:31 ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/19/31/)) also refers to the day of Preparation and the next day being a special Sabbath. The word preparation, [Paraskevi](https://www.blueletterbible.org/lexicon/g3904/kjv/tr/0-1/), is the Greek name for [Friday](https://glosbe.com/el/en/%CF%80%CE%B1%CF%81%CE%B1%CF%83%CE%BA%CE%B5%CF%85%CE%AE)) 
 
 John’s Gospel timeline, places the Last Supper on Wednesday, before Passover, and suggests that Jesus was handed over for crucifixion on Thursday morning. This timing is significant as it more accurately aligns with prophecies Christ made about his death and resurrection, that, he would be dead for 3 days. Additionally, if this timeline is accurate, at the precise moment that Jesus died on the cross, around 3:00 PM, the temple lambs were being offered for sacrifice at the Temple Mount.  
 
@@ -160,7 +160,7 @@ Major Events/ Doctrines
 
 ​​Bethany
 
-​[John 11:1–44](https://www.churchofjesuschrist.org/study/scriptures/nt/john/11.1-44?lang=eng#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/11/1-44/)); [12:1–2, 9–11](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12.1-2,9-11?lang=eng#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/1-11/))
+​[John 11:1–44](https://www.blueletterbible.org/kjv/jhn/11/1-44/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/11/1-44/)); [12:1–2, 9–11](https://www.blueletterbible.org/kjv/jhn/12/1-2/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/1-11/))
 
 ​
 
@@ -170,7 +170,7 @@ Major Events/ Doctrines
 
 ​Bethany
 
-[​John 12:1-8](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=1-7#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/1-8/)) 
+[​John 12:1-8](https://www.blueletterbible.org/kjv/jhn/12/1-7/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/1-8/)) 
 
 ​
 
@@ -180,7 +180,7 @@ Major Events/ Doctrines
 
 ​Bethany
 
-[​John 12:4-8](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=1-7#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/4-8/)) 
+[​John 12:4-8](https://www.blueletterbible.org/kjv/jhn/12/1-7/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/4-8/)) 
 
 ​
 
@@ -190,7 +190,7 @@ Major Events/ Doctrines
 
 ​​​​Jerusalem
 
-[​John 12:10-11](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=10-11#p10) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/10-11/)) 
+[​John 12:10-11](https://www.blueletterbible.org/kjv/jhn/12/10-11/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/10-11/)) 
 
 ​
 
@@ -210,9 +210,9 @@ Major Events/ Doctrines
 
 ​Mount of Olives
 
-​​[Matthew 21:1-6](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=eng&id=1-11#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/1-6/)), [Mark 11:2-7](https://www.churchofjesuschrist.org/study/scriptures/nt/mark/11?lang=eng&id=2-7#p2) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/2-7/)), [Luke 19:30-35](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=eng&id=30-35#p30), ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/19/30-35/)), [John 12:12–15](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12.12-15?lang=eng#p12) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/12-15/))
+​​[Matthew 21:1-6](https://www.blueletterbible.org/kjv/mat/21/1-11/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/1-6/)), [Mark 11:2-7](https://www.blueletterbible.org/kjv/mar/11/2-7/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/2-7/)), [Luke 19:30-35](https://www.blueletterbible.org/kjv/luk/19/30-35/), ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/19/30-35/)), [John 12:12–15](https://www.blueletterbible.org/kjv/jhn/12/12-15/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/12-15/))
 
-​​[Zechariah 9:9](https://www.churchofjesuschrist.org/study/scriptures/ot/zech/9.9?lang=eng#p9) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/zec/9/9/)), [1 Kings 1:33](https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=eng&id=33#p33) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/1ki/1/33/))
+​​[Zechariah 9:9](https://www.blueletterbible.org/kjv/zec/9/9/) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/zec/9/9/)), [1 Kings 1:33](https://www.blueletterbible.org/kjv/1ki/1/33/) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/1ki/1/33/))
 
 ​
 
@@ -220,7 +220,7 @@ Major Events/ Doctrines
 
 ​​​Jerusalem
 
-​[Matthew 21: 7-11](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=eng&id=1-11#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/7-11/))
+​[Matthew 21: 7-11](https://www.blueletterbible.org/kjv/mat/21/1-11/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/7-11/))
 
 ​[Zechariah 9:9](http://scriptures.lds.org/en/zech/9/9#9) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/zec/9/9/))
 
@@ -230,9 +230,9 @@ Significance of Palm Branches & Hosanna Shout
 
 ​Jerusalem
 
-​[Matthew 21:8–11](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21.8-11?lang=eng#p8) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/8-11/)); [Mark 11:9](https://www.churchofjesuschrist.org/study/scriptures/nt/mark/11?lang=eng&id=9#p9) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/9/)),  [John 12:13 ](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=12-13#p12)([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/13/))
+​[Matthew 21:8–11](https://www.blueletterbible.org/kjv/mat/21/8-11/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/8-11/)); [Mark 11:9](https://www.blueletterbible.org/kjv/mar/11/9/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/9/)),  [John 12:13 ](https://www.blueletterbible.org/kjv/jhn/12/12-13/)([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/13/))
 
-[Phoinix](https://www.blueletterbible.org/lexicon/g5404/kjv/tr/0-1/), ([תָּמָר](https://www.blueletterbible.org/lexicon/h8558/kjv/wlc/0-1/) Tamar, part of the traditions associated with  [Sukkot](https://www.blueletterbible.org/lexicon/h5521/kjv/wlc/0-1/) [Lev 23:40-44](https://www.churchofjesuschrist.org/study/scriptures/ot/lev/23?lang=eng&id=33-44#32) [INT](https://www.blueletterbible.org/tools/interlinear/wlc/lev/23/40-44/)) [Hosanna](https://www.blueletterbible.org/lexicon/g5614/kjv/tr/0-1/) from [יָשַׁע (H3467)](https://www.blueletterbible.org/lexicon/h3467/kjv/tr/0-1/) and [נָא (H4994)](https://www.blueletterbible.org/lexicon/h4994/kjv/tr/0-1/)  [Psalms 118:25-26](https://www.churchofjesuschrist.org/study/scriptures/ot/ps/118?lang=eng&id=26#p26) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/psa/118/25-26/)) 
+[Phoinix](https://www.blueletterbible.org/lexicon/g5404/kjv/tr/0-1/), ([תָּמָר](https://www.blueletterbible.org/lexicon/h8558/kjv/wlc/0-1/) Tamar, part of the traditions associated with  [Sukkot](https://www.blueletterbible.org/lexicon/h5521/kjv/wlc/0-1/) [Lev 23:40-44](https://www.blueletterbible.org/kjv/lev/23/33-44/) [INT](https://www.blueletterbible.org/tools/interlinear/wlc/lev/23/40-44/)) [Hosanna](https://www.blueletterbible.org/lexicon/g5614/kjv/tr/0-1/) from [יָשַׁע (H3467)](https://www.blueletterbible.org/lexicon/h3467/kjv/tr/0-1/) and [נָא (H4994)](https://www.blueletterbible.org/lexicon/h4994/kjv/tr/0-1/)  [Psalms 118:25-26](https://www.blueletterbible.org/kjv/psa/118/26/) ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/psa/118/25-26/)) 
 
 [​MOC Video](https://www.youtube.com/watch?v=u6PmxypqZ9I&list=PLpjohncRg94FhYbYpR0PLlf3difx1uk_x&index=8) 
 
@@ -248,7 +248,7 @@ Pharisees disapprove
 
 Near Jerusalem
 
-[​Luke 19:44](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=eng&id=41-44#p40) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/19/44/)) 
+[​Luke 19:44](https://www.blueletterbible.org/kjv/luk/19/41-44/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/19/44/)) 
 
 ​
 
@@ -256,7 +256,7 @@ Near Jerusalem
 
 Jerusalem
 
-[​John 12:20–36](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=20-22#p19) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/20-36/)) 
+[​John 12:20–36](https://www.blueletterbible.org/kjv/jhn/12/20-22/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/20-36/)) 
 
 ​
 
@@ -266,7 +266,7 @@ Discourse: Jesus sent by the Father
 
 ​Jerusalem
 
-[John 12:23-50](https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=eng&id=23-50#p22) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/23-50/)) 
+[John 12:23-50](https://www.blueletterbible.org/kjv/jhn/12/23-50/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/12/23-50/)) 
 
 ​
 
@@ -276,7 +276,7 @@ Discourse: Jesus sent by the Father
 
 Temple
 
-[​Matthew 21:12-16](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=eng&id=12-16#p11) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/12-16/)), [Mark 11:15–19](https://www.churchofjesuschrist.org/scriptures/nt/mark/11.15-19?lang=eng#p14) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/15-19/)), [Luke 19:45–48](https://www.churchofjesuschrist.org/scriptures/nt/luke/19.45-48?lang=eng#p44) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/19/45-48/))
+[​Matthew 21:12-16](https://www.blueletterbible.org/kjv/mat/21/12-16/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/12-16/)), [Mark 11:15–19](https://www.churchofjesuschrist.org/scriptures/nt/mark/11.15-19?lang=eng#p14) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/15-19/)), [Luke 19:45–48](https://www.churchofjesuschrist.org/scriptures/nt/luke/19.45-48?lang=eng#p44) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/19/45-48/))
 
 Exodus 19:4-6 ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/exo/19/4-6/)), Isaiah 6:1-4 ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/isa/6/1-4/)) 
 
@@ -286,7 +286,7 @@ Exodus 19:4-6 ([INT](https://www.blueletterbible.org/tools/interlinear/wlc/exo/1
 
 ​Near Bethany
 
-[​Matthew 21:18-22](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=eng&id=18-22#p17) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/18-22/)), [Mark 11:12–14, 20–26](https://www.churchofjesuschrist.org/scriptures/nt/mark/11.12-14,20-26?lang=eng#p11) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/12-26/)), [Luke 13:6–9](https://www.churchofjesuschrist.org/scriptures/nt/luke/13.6-9?lang=eng#p5) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/13/6-9/)) 
+[​Matthew 21:18-22](https://www.blueletterbible.org/kjv/mat/21/18-22/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/21/18-22/)), [Mark 11:12–14, 20–26](https://www.churchofjesuschrist.org/scriptures/nt/mark/11.12-14,20-26?lang=eng#p11) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/11/12-26/)), [Luke 13:6–9](https://www.churchofjesuschrist.org/scriptures/nt/luke/13.6-9?lang=eng#p5) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/13/6-9/)) 
 
 ​
 
@@ -447,7 +447,7 @@ Widow’s mite
 
 ​Near Jerusalem
 
-​[Matthew 26:2](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=eng&id=2#p1) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/26/2/)) 
+​[Matthew 26:2](https://www.blueletterbible.org/kjv/mat/26/2/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/26/2/)) 
 
 ​
 
@@ -718,7 +718,7 @@ Widow’s mite
 
 ​Jerusalem
 
-​[Matthew 27:1](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=eng&id=1#p0) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/27/1/)), [Mark 15:1](https://www.churchofjesuschrist.org/scriptures/nt/mark/15.1?lang=eng#p0) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/1/)), [Luke 22:66](https://www.churchofjesuschrist.org/scriptures/nt/luke/22.66?lang=eng#p65) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/22/66/)), [John 18:28](https://www.churchofjesuschrist.org/scriptures/nt/john/18.28?lang=eng#p27) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/18/28/))
+​[Matthew 27:1](https://www.blueletterbible.org/kjv/mat/27/1/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/27/1/)), [Mark 15:1](https://www.churchofjesuschrist.org/scriptures/nt/mark/15.1?lang=eng#p0) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/1/)), [Luke 22:66](https://www.churchofjesuschrist.org/scriptures/nt/luke/22.66?lang=eng#p65) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/22/66/)), [John 18:28](https://www.churchofjesuschrist.org/scriptures/nt/john/18.28?lang=eng#p27) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/18/28/))
 
 ​
 
@@ -901,7 +901,7 @@ Jesus calls out to his Father, "Eli, Elu, lama sabachthani?"
 
 ​
 
-​Matthew 27:46 ([INT](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=eng)), Mark 15:34 ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/34/))
+​Matthew 27:46 ([INT](https://www.blueletterbible.org/kjv/mat/27/46/)), Mark 15:34 ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/34/))
 
 ​
 

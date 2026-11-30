@@ -254,7 +254,7 @@ Initial sets of interrogations and  trials, lasting throughout the night.  This 
 
 Likely moved through several locations, including various assembly halls and dungeons (situated below the home of the High Priest)
 
-​[Matthew 27:1](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=eng&id=1#p0) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/27/1/)), [Mark 15:1](https://www.churchofjesuschrist.org/scriptures/nt/mark/15.1?lang=eng#p0) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/1/)), [Luke 22:66](https://www.churchofjesuschrist.org/scriptures/nt/luke/22.66?lang=eng#p65) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/22/66/)), [John 18:28](https://www.churchofjesuschrist.org/scriptures/nt/john/18.28?lang=eng#p27) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/18/28/))
+​[Matthew 27:1](https://www.blueletterbible.org/kjv/mat/27/1/) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mat/27/1/)), [Mark 15:1](https://www.churchofjesuschrist.org/scriptures/nt/mark/15.1?lang=eng#p0) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/1/)), [Luke 22:66](https://www.churchofjesuschrist.org/scriptures/nt/luke/22.66?lang=eng#p65) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/luk/22/66/)), [John 18:28](https://www.churchofjesuschrist.org/scriptures/nt/john/18.28?lang=eng#p27) ([INT](https://www.blueletterbible.org/tools/interlinear/tr/jhn/18/28/))
 
 - [The Trial of Jesus: His Blood Be On Us](https://youtu.be/fx8Zu862yms?si=S1rYN5h-Aju9S8Ot) [?](https://knowhy.bookofmormoncentral.org/knowhy/how-does-jesuss-intercessory-prayer-point-us-to-the-temple)
 
@@ -388,7 +388,7 @@ Jesus calls out to his Father, "Eli, Eli, lama sabachthani?"
 
 Calvary​
 
-​Matthew 27:46 ([INT](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=eng)), Mark 15:34 ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/34/))
+​Matthew 27:46 ([INT](https://www.blueletterbible.org/kjv/mat/27/46/)), Mark 15:34 ([INT](https://www.blueletterbible.org/tools/interlinear/tr/mar/15/34/))
 
 ​Death of [Jesus Christ](http://www.mormon.org/beliefs/jesus-christ) (9th hour, around 3:00 PM, the same time that the Passover lambs at the Temple are being slain in preparation for Passover)
 

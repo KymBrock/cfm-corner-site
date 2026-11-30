@@ -540,7 +540,7 @@ Scriptural Parallels:
 
 5 And by the power of the Holy Ghost ye may know the truth of all things.
 
-- [James 1:5](https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=eng#study_summary1): "If any of you lack wisdom, let him ask of God..."
+- [James 1:5](https://www.blueletterbible.org/kjv/jam/1/5/): "If any of you lack wisdom, let him ask of God..."
 
 Emphasizes the accessibility of revelation through sincere, faithful seeking.
 
@@ -636,7 +636,7 @@ Symbolism Across Scriptures:
 
 - [Matthew 6:33](https://www.blueletterbible.org/kjv/mat/6/33/s_935033): "Seek ye first the kingdom of God." 
 
-- [2 Nephi 28:29-30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30), and[ ](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/28?lang=eng&id=p9-p13#p9)[Isaiah 28:9-13](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/28?lang=eng&id=p9-p13#p9): “I will give unto the children of men line upon line, precept upon precept, here a little and there a little; and blessed are those who hearken unto my precepts, and lend an ear unto my counsel, for they shall learn wisdom; for unto him that receiveth I will give more; and from them that shall say, We have enough, from them shall be taken away even that which they have.”
+- [2 Nephi 28:29-30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30), and[ ](https://www.blueletterbible.org/kjv/isa/28/9-13/)[Isaiah 28:9-13](https://www.blueletterbible.org/kjv/isa/28/9-13/): “I will give unto the children of men line upon line, precept upon precept, here a little and there a little; and blessed are those who hearken unto my precepts, and lend an ear unto my counsel, for they shall learn wisdom; for unto him that receiveth I will give more; and from them that shall say, We have enough, from them shall be taken away even that which they have.”
 
 - [Mosiah 2:36](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=eng#p32): “guide you in wisdom’s paths that ye may be blessed, prospered, and preserved—
 
@@ -786,7 +786,7 @@ Scriptural Parallels:
 
 These verses highlight the preeminence of salvation above all spiritual gifts. While spiritual gifts enrich and empower, salvation is the ultimate gift granted through Jesus Christ. Recognizing that Yehoshuah/Yeshua—the very name of Christ—embodies salvation, this passage reaffirms that through Him, we receive the greatest possible blessing: eternal life in the presence of God. 
 
-[Matthew 1:21](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=eng) and thou shalt call his name Jesus (Salvation).
+[Matthew 1:21](https://www.blueletterbible.org/kjv/mat/1/21/) and thou shalt call his name Jesus (Salvation).
 
 Verse 14-17 - Enlightened by the Spirit of Truth
 

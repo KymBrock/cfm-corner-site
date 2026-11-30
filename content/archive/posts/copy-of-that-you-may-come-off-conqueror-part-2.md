@@ -410,7 +410,7 @@ Reflection Questions:
 
 - [D&C 4:3 (If ye have desires to serve God, ye are called)](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/4.3)
 
-- [Proverbs 3:5–6 (Trust in the Lord)](https://www.blueletterbible.org/tools/interlinear/wlc-kjv/pro/3/5-6/)[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/john/7.17)
+- [Proverbs 3:5–6 (Trust in the Lord)](https://www.blueletterbible.org/tools/interlinear/wlc-kjv/pro/3/5-6/)[ ](https://www.blueletterbible.org/kjv/jhn/7/17/)
 
 - [John 7:17 (Willingness to do God’s will leads to knowledge)](https://www.blueletterbible.org/tools/interlinear/tr/jhn/7/17/)
 
@@ -446,15 +446,15 @@ Reflection Questions:
 
 - [Mosiah 2:41 (Blessed and happy state of those who keep commandments)](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2.41)
 
-- [John 14:15 (If ye love me, keep my commandments)](https://www.churchofjesuschrist.org/study/scriptures/nt/john/14.15)
+- [John 14:15 (If ye love me, keep my commandments)](https://www.blueletterbible.org/kjv/jhn/14/15/)
 
 - “[Why Did Nephi Want to Know the Mysteries of God?](https://knowhy.bookofmormoncentral.org/knowhy/why-did-nephi-want-to-know-the-mysteries-of-god)
 
 - [D&C 82:10 (Lord is bound when we obey)](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/82.10)[ ](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2.41)
 
-- [Mosiah 2:41 (Blessed and happy state of those who keep commandments)](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2.41)[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/john/14.15)
+- [Mosiah 2:41 (Blessed and happy state of those who keep commandments)](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2.41)[ ](https://www.blueletterbible.org/kjv/jhn/14/15/)
 
-- [John 14:15 (If ye love me, keep my commandments)](https://www.churchofjesuschrist.org/study/scriptures/nt/john/14.15)
+- [John 14:15 (If ye love me, keep my commandments)](https://www.blueletterbible.org/kjv/jhn/14/15/)
 
 Verses 11–15 – Seek Counsel & the Holy Ghost
 
@@ -480,7 +480,7 @@ Reflection Questions:
 
 - [Mosiah 4:27 (Do not run faster than you have strength)](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/4.27)
 
-- [James 1:5 (Ask of God for wisdom)](https://www.churchofjesuschrist.org/study/scriptures/nt/james/1.5)
+- [James 1:5 (Ask of God for wisdom)](https://www.blueletterbible.org/kjv/jam/1/5/)
 
 Verses 16–20 – Obtain God’s Word, Then Teach
 
@@ -500,7 +500,7 @@ Reflection Questions:
 
 - [D&C 50:13–14 (Ordained to preach the gospel by the Spirit)](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/50.13-14)
 
-- [Luke 24:32 (He opened the scriptures to us)](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24.32)
+- [Luke 24:32 (He opened the scriptures to us)](https://www.blueletterbible.org/kjv/luk/24/32/)
 
 - [1 Nephi 19:23 (Likening scriptures to ourselves)](https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.23)
 

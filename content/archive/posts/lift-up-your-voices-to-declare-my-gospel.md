@@ -1146,7 +1146,7 @@ Saints: [Gathered In](https://www.churchofjesuschrist.org/study/history/saints-v
 
 - [&#x27;Go to the Ohio&#x27;](https://www.churchofjesuschrist.org/study/manual/revelations-in-context/go-to-the-ohio?lang=eng&para=9-11#p9)
 
-[John 17:21](https://www.blueletterbible.org/kjv/jhn/17/21/t_conc_1019021);[ D&C 93:3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93.3); [“one” (Greek: heis)](https://www.blueletterbible.org/lexicon/g1520/kjv/tr/0-1/); See also[ Colossians 1:15–20](https://www.churchofjesuschrist.org/study/scriptures/nt/col/1.15-20).
+[John 17:21](https://www.blueletterbible.org/kjv/jhn/17/21/t_conc_1019021);[ D&C 93:3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93.3); [“one” (Greek: heis)](https://www.blueletterbible.org/lexicon/g1520/kjv/tr/0-1/); See also[ Colossians 1:15–20](https://www.blueletterbible.org/kjv/col/1/15-20/).
 
 - ### [The Joseph Smith Translation](https://rsc.byu.edu/sperry-symposium-classics-doctrine-covenants/joseph-smith-translation-0)
 
@@ -1164,9 +1164,9 @@ Reflection: 
 
 What callings or purposes might the Lord be preparing me for—even if I “know it not”?
 
--[Luke 1:17](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1.17);[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8.14-17)
+-[Luke 1:17](https://www.blueletterbible.org/kjv/luk/1/17/);[ ](https://www.blueletterbible.org/kjv/act/8/14-17/)
 
--[Acts 8:14–17](https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8.14-17); JST and Restoration parallels to John’s ministry
+-[Acts 8:14–17](https://www.blueletterbible.org/kjv/act/8/14-17/); JST and Restoration parallels to John’s ministry
 
 Verses 8–12 – Miracles, Faith, and Babylon’s Fall
 
@@ -1180,7 +1180,7 @@ Reflection: 
 
 Am I prepared to receive the “fulness” of the gospel and the spiritual gifts the Lord offers—or do doubts and distractions limit my readiness?
 
--[Isaiah 59:1](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/59.1)[ ](https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12)
+-[Isaiah 59:1](https://www.blueletterbible.org/kjv/isa/59/1/)[ ](https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12)
 
 -[Ether 12:12–18](https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12); See also[ “miracle” (Greek: dynamis)](https://www.blueletterbible.org/lexicon/g1411/kjv/tr/0-1/).
 
@@ -1202,11 +1202,11 @@ What kinds of fruits and offerings are we preparing for the Savior? 
 
 In what ways might I feel “weak” or unqualified—and how can I trust and allow God to use my weaknesses for good?
 
-[Micah 4:13](https://www.churchofjesuschrist.org/study/scriptures/ot/micah/4.13)[ ](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.19-23)
+[Micah 4:13](https://www.blueletterbible.org/kjv/mic/4/13/)[ ](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.19-23)
 
-[D&C 1:19–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.19-23)[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/1.27-29)
+[D&C 1:19–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.19-23)[ ](https://www.blueletterbible.org/kjv/1co/1/27-29/)
 
-[1 Corinthians 1:27–29](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/1.27-29).
+[1 Corinthians 1:27–29](https://www.blueletterbible.org/kjv/1co/1/27-29/).
 
 - [Threshing Process](https://youtu.be/s6CxzZvkUtA?si=U7e9ga87inm6AyYA)
 
@@ -1218,9 +1218,9 @@ Joseph is entrusted with “the keys of the mystery of those things which have b
 
 Language Insight: “Mystery” in Greek is [mystērion](https://www.blueletterbible.org/lexicon/g3466/kjv/tr/0-1/), meaning sacred secrets revealed through divine initiation—not unknowable information.
 
--[2 Nephi 27:7–10](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.7-10)[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/10)
+-[2 Nephi 27:7–10](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.7-10)<a href="https://www.blueletterbible.org/kjv/rev/10/1/" data-ref="Revelation 10"> </a>
 
--[Revelation 10:1–11](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/10) 
+-[Revelation 10:1–11](https://www.blueletterbible.org/kjv/rev/10/1-11/) 
 
 Verses 20–23 – The Inspired Translation and Sidney’s Role as Scribe
 
@@ -1234,9 +1234,9 @@ Reflection:
 
 What does it mean to you that the scriptures are given from “the bosom” of the Lord? How might that change how you approach your study?
 
-[JST Introduction](https://www.churchofjesuschrist.org/study/manual/the-joseph-smith-translation/overview)[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2.9-13)
+[JST Introduction](https://www.churchofjesuschrist.org/study/manual/the-joseph-smith-translation/overview)[ ](https://www.blueletterbible.org/kjv/1co/2/9-13/)
 
-[1 Corinthians 2:9–13](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2.9-13).
+[1 Corinthians 2:9–13](https://www.blueletterbible.org/kjv/1co/2/9-13/).
 
 Verses 24–27 – Encouragement, Rejoicing, and the Coming of the Lord
 
@@ -1254,9 +1254,9 @@ How can I cultivate greater courage and trust in the Lord’s promises—especia
 
 [How Far](https://archive.bookofmormoncentral.org/content/glory-son)
 
--[D&C 45:39](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45.39)[ ](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/21.28)
+-[D&C 45:39](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45.39)[ ](https://www.blueletterbible.org/kjv/luk/21/28/)
 
--[Luke 21:28](https://www.churchofjesuschrist.org/study/scriptures/nt/luke/21.28)[ ](https://www.churchofjesuschrist.org/study/scriptures/jst/jst-matt/25)
+-[Luke 21:28](https://www.blueletterbible.org/kjv/luk/21/28/)[ ](https://www.churchofjesuschrist.org/study/scriptures/jst/jst-matt/25)
 
 -[JST Matthew 25:1–13](https://www.churchofjesuschrist.org/study/scriptures/jst/jst-matt/25).
 

@@ -270,7 +270,7 @@ The use of the word “seraphic” calls to mind the seraphim (שָׂרָף �
 
 Yet in a divine inversion, what began as a curse becomes a symbol of redemption. When the Israelites cried out in repentance, the Lord commanded Moses to create a brazen serpent and raise it upon a pole, instructing the people to look upon it and live ([Numbers 21:8–9](https://www.blueletterbible.org/kjv/num/21/8-9/s_138008), [Alma 33:19–22](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/33?lang=eng), [John 3:14–15](https://www.blueletterbible.org/kjv/jhn/3/14-15/s_1000014)). In this moment, the seraphic symbol of the serpent, once associated with sin and death, is transformed into a representation of faith, obedience, and healing—ultimately foreshadowing Jesus Christ, who would be lifted up on the cross.
 
-Just as the seraphim in Isaiah’s vision purify Isaiah’s lips with a burning coal from the altar ([Isaiah 6:6–7](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/6?lang=eng&id=p7-p8#p7)), the fiery serpents in the wilderness serve as instruments of purification, reminding us that divine fire both burns and sanctifies. This paradox encapsulates the Atonement: what once brought pain now brings healing. The call to “look to God and live” ([Alma 37:46](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=eng)) becomes a sacred echo of both Eden and Sinai, both judgment and mercy—ultimately fulfilled in Christ’s triumph over sin and death.
+Just as the seraphim in Isaiah’s vision purify Isaiah’s lips with a burning coal from the altar ([Isaiah 6:6–7](https://www.blueletterbible.org/kjv/isa/6/7-8/)), the fiery serpents in the wilderness serve as instruments of purification, reminding us that divine fire both burns and sanctifies. This paradox encapsulates the Atonement: what once brought pain now brings healing. The call to “look to God and live” ([Alma 37:46](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=eng)) becomes a sacred echo of both Eden and Sinai, both judgment and mercy—ultimately fulfilled in Christ’s triumph over sin and death.
 
 “Bosom” (Greek: [kolpos](https://www.blueletterbible.org/lexicon/g2859/kjv/tr/0-1/) – κόλπος) conveys intimacy, acceptance, trust, and eternal rest—see [Luke 16:22 ](https://www.blueletterbible.org/tools/interlinear/tr/luk/16/1-31/#s989022)(“Abraham’s bosom,” the bosom of a garment, i.e. a pocket for holding sacred and treasured things… the breastplate of righteousness, Urim & Thummim, symbols pertaining to the covenant).
 
@@ -490,7 +490,7 @@ The Lord’s warning against favoritism (vv. 24–26) includes a parable of the 
 
 - “Ye shall have no laws but my laws when I come” Indicates the restoration of divine governance at the Second Coming—a society so sanctified that all live the law of Christ by nature, not by compulsion (compare Zion in [4 Nephi 1:15–17](https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=eng)).
 
-- “Esteem his brother as himself” Ties to [Leviticus 19:18](https://www.blueletterbible.org/kjv/lev/19/18/s_109018) – “Thou shalt love thy neighbor as thyself”, and later reinforced by Christ in [Matthew 22:39](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/22?lang=eng&id=p39-p41#p39). This is a central law of Zion: equity through divine love.
+- “Esteem his brother as himself” Ties to [Leviticus 19:18](https://www.blueletterbible.org/kjv/lev/19/18/s_109018) – “Thou shalt love thy neighbor as thyself”, and later reinforced by Christ in [Matthew 22:39](https://www.blueletterbible.org/kjv/mat/22/39-41/). This is a central law of Zion: equity through divine love.
 
 ### Reflection Questions:
 
@@ -792,7 +792,7 @@ The Lord’s pattern here echoes that of Saul/Paul’s conversion: a dramatic re
 
 [2 Nephi 31:5–13](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=eng&id=p17-p18#p17) – Baptism is the gate
 
-[Acts 22:16](https://www.churchofjesuschrist.org/study/scriptures/nt/acts/22?lang=eng&id=p16-p17#p16) – “Arise and be baptized”
+[Acts 22:16](https://www.blueletterbible.org/kjv/act/22/16-17/) – “Arise and be baptized”
 
 [D&C 4:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/4?lang=eng&id=p3-p4#p3) – “If ye have desires to serve…”
 

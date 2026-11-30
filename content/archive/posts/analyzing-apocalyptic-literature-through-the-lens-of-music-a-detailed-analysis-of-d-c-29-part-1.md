@@ -1006,11 +1006,11 @@ they shall be filled with the knowledge of the Lord, and shall [see](https://www
 
 [Rev 5:9](https://www.blueletterbible.org/tools/interlinear/tr/rev/5/9/)
 
-they [sung](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5?lang=eng&id=p9#note9a) a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast [redeemed](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5?lang=eng&id=p9#note9b) us to God by thy blood out of every [kindred](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5?lang=eng&id=p9#note9c), and tongue, and people, and nation;
+they [sung](https://www.blueletterbible.org/kjv/rev/5/9/) a new song, saying, Thou art worthy to take the book, and to open the seals thereof: for thou wast slain, and hast [redeemed](https://www.blueletterbible.org/kjv/rev/5/9/) us to God by thy blood out of every [kindred](https://www.blueletterbible.org/kjv/rev/5/9/), and tongue, and people, and nation;
 
 [Rev 15:3](https://www.blueletterbible.org/tools/interlinear/tr/rev/15/3/)
 
-3 And they [sing](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15?lang=eng&id=p3#note3a) the song of Moses the servant of God, and the song of the Lamb, saying, [Great](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15?lang=eng&id=p3#note3b) and marvellous are thy works, Lord God Almighty; [just](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15?lang=eng&id=p3#note3c) and true are thy ways, thou King of [saints](https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15?lang=eng&id=p3#note3d).
+3 And they [sing](https://www.blueletterbible.org/kjv/rev/15/3/) the song of Moses the servant of God, and the song of the Lamb, saying, [Great](https://www.blueletterbible.org/kjv/rev/15/3/) and marvellous are thy works, Lord God Almighty; [just](https://www.blueletterbible.org/kjv/rev/15/3/) and true are thy ways, thou King of [saints](https://www.blueletterbible.org/kjv/rev/15/3/).
 
 ## Reflection: Which Bride Am I Becoming?
 
@@ -1152,11 +1152,11 @@ The resurrection of the body
 
 Order of resurrection: just before unjust
 
-[2 Peter 3:10–13](https://www.churchofjesuschrist.org/study/scriptures/nt/2-pet/3?lang=eng&id=p10#p10)
+[2 Peter 3:10–13](https://www.blueletterbible.org/kjv/2pe/3/10/)
 
 “The elements shall melt with fervent heat”
 
-[Isaiah 65:17](https://www.churchofjesuschrist.org/study/scriptures/ot/isa/65?lang=eng&id=p17-p18#p17)
+[Isaiah 65:17](https://www.blueletterbible.org/kjv/isa/65/17-18/)
 
 “Behold, I create new heavens and a new earth”
 
